@@ -8,17 +8,17 @@ module.exports = [
   type: "about",
   title: { fr: "Qui sommes-nous", en: "About us", ar: "من نحن" },
   desc: {
-    fr: "Formosa Espresso importe en Tunisie les machines espresso et moulins professionnels Gemilai, avec conseil, installation, formation et service après-vente.",
-    en: "Formosa Espresso brings Gemilai professional espresso machines and grinders to Tunisia, with advice, installation, training and after-sales service.",
-    ar: "Formosa Espresso تستورد إلى تونس آلات الإسبريسو والمطاحن الاحترافية Gemilai، مع النصيحة والتركيب والتكوين وخدمة ما بعد البيع."
+    fr: "Formosa Espresso importe en Tunisie des machines espresso et moulins professionnels chinois de haute qualité, avec conseil, installation, formation et service après-vente.",
+    en: "Formosa Espresso brings high-quality Chinese professional espresso machines and grinders to Tunisia, with advice, installation, training and after-sales service.",
+    ar: "Formosa Espresso تستورد إلى تونس آلات إسبريسو ومطاحن احترافية صينية عالية الجودة، مع النصيحة والتركيب والتكوين وخدمة ما بعد البيع."
   },
   body: {
     fr: [
-      "Formosa Espresso équipe les cafés, restaurants et hôtels tunisiens en machines espresso et moulins professionnels Gemilai. Notre idée est simple : un matériel professionnel fiable, à un prix juste et affiché en dinars, avec un interlocuteur qui reste là après la livraison.",
+      "Formosa Espresso équipe les cafés, restaurants et hôtels tunisiens en machines espresso et moulins professionnels chinois de haute qualité. Notre idée est simple : un matériel professionnel fiable, à un prix juste et affiché en dinars, avec un interlocuteur qui reste là après la livraison.",
       "## Pourquoi « Formosa » ?",
       "Formosa, « la belle île », est l’ancien nom de Taïwan. C’est là que vit notre fondateur, un Tunisien installé en Asie, au plus près des fabricants. C’est aussi ce que raconte notre logo : la silhouette de l’île, avec une branche de caféier en son cœur.",
-      "## Pourquoi Gemilai ?",
-      "Gemilai est un fabricant de machines espresso du Guangdong, présent dans une trentaine de pays. Ses machines commerciales offrent ce qu’on attend d’un vrai comptoir (porte-filtre 58 mm, chaudières indépendantes, régulation PID, doses programmées sur les modèles haut de gamme) à un prix plus accessible que beaucoup d’alternatives.",
+      "## Pourquoi des machines chinoises ?",
+      "La Chine fabrique aujourd’hui une grande partie des machines espresso vendues dans le monde. Nous sélectionnons sur place des usines spécialisées et des modèles qui offrent ce qu’on attend d’un vrai comptoir (porte-filtre 58 mm, chaudières indépendantes, régulation PID, doses programmées sur les modèles haut de gamme) à un prix plus accessible que beaucoup d’alternatives.",
       "## Ce que nous faisons",
       "- Conseil : nous vous aidons à choisir la machine et le moulin adaptés à votre volume et à votre budget.",
       "- Importation : nous nous occupons de la commande, du transport et du dédouanement.",
@@ -32,11 +32,11 @@ module.exports = [
       "Vous avez un projet ? [Découvrez notre gamme](range) ou [écrivez-nous](contact)."
     ],
     en: [
-      "Formosa Espresso equips Tunisian cafés, restaurants and hotels with Gemilai professional espresso machines and grinders. Our idea is simple: reliable professional equipment at a fair price shown in dinars, with a contact who is still there after delivery.",
+      "Formosa Espresso equips Tunisian cafés, restaurants and hotels with high-quality Chinese professional espresso machines and grinders. Our idea is simple: reliable professional equipment at a fair price shown in dinars, with a contact who is still there after delivery.",
       "## Why “Formosa”?",
       "Formosa, “the beautiful island”, is the old name of Taiwan. That is where our founder lives: a Tunisian based in Asia, close to the manufacturers. It is also what our logo tells: the outline of the island with a coffee branch at its heart.",
-      "## Why Gemilai?",
-      "Gemilai is an espresso machine manufacturer from Guangdong, present in around thirty countries. Its commercial machines offer what you expect from a real counter (58 mm portafilter, independent boilers, PID temperature control, programmed doses on the top models) at a more accessible price than many alternatives.",
+      "## Why Chinese machines?",
+      "China now builds a large share of the world’s espresso machines. We select specialist factories and models on site that offer what you expect from a real counter (58 mm portafilter, independent boilers, PID temperature control, programmed doses on the top models) at a more accessible price than many alternatives.",
       "## What we do",
       "- Advice: we help you choose the machine and grinder that fit your volume and budget.",
       "- Import: we handle ordering, shipping and customs clearance.",
@@ -50,11 +50,11 @@ module.exports = [
       "Have a project? [See our range](range) or [write to us](contact)."
     ],
     ar: [
-      "تجهّز Formosa Espresso المقاهي والمطاعم والنزل في تونس بآلات الإسبريسو والمطاحن الاحترافية Gemilai. فكرتنا بسيطة: معدّات احترافية موثوقة بسعر عادل معلن بالدينار، مع مخاطب يبقى إلى جانبك بعد التسليم.",
+      "تجهّز Formosa Espresso المقاهي والمطاعم والنزل في تونس بآلات إسبريسو ومطاحن احترافية صينية عالية الجودة. فكرتنا بسيطة: معدّات احترافية موثوقة بسعر عادل معلن بالدينار، مع مخاطب يبقى إلى جانبك بعد التسليم.",
       "## لماذا «Formosa»؟",
       "Formosa أي «الجزيرة الجميلة» هو الاسم القديم لتايوان. هناك يعيش مؤسّسنا، تونسي مقيم في آسيا قريبًا من المصنّعين. وهذا ما يرويه شعارنا أيضًا: شكل الجزيرة وفي قلبها غصن شجرة بنّ.",
-      "## لماذا Gemilai؟",
-      "Gemilai مصنّع لآلات الإسبريسو من مقاطعة غوانغدونغ، حاضر في نحو ثلاثين بلدًا. توفّر آلاته التجارية ما يُنتظر من مشرب حقيقي (حامل فلتر 58 مم، غلايات مستقلة، تحكّم PID في الحرارة، جرعات مبرمجة في الطرازات العليا) بسعر في المتناول أكثر من بدائل كثيرة.",
+      "## لماذا آلات صينية؟",
+      "تصنع الصين اليوم جزءًا كبيرًا من آلات الإسبريسو في العالم. نختار بأنفسنا مصانع متخصصة وطرازات توفّر ما يُنتظر من مشرب حقيقي (حامل فلتر 58 مم، غلايات مستقلة، تحكّم PID في الحرارة، جرعات مبرمجة في الطرازات العليا) بسعر في المتناول أكثر من بدائل كثيرة.",
       "## ماذا نقدّم",
       "- النصيحة: نساعدك على اختيار الآلة والمطحنة المناسبتين لحجم عملك وميزانيتك.",
       "- الاستيراد: نتكفّل بالطلب والشحن والتخليص الديواني.",

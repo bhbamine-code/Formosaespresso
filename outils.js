@@ -51,15 +51,15 @@
     gNote: L("Repères indicatifs : le nombre de groupes dépend surtout de vos heures de pointe. Nous affinons le choix avec vous, gratuitement.",
              "Rules of thumb: the number of groups depends mostly on your peak hours. We fine-tune the choice with you, free of charge.",
              "هذه مؤشرات تقريبية: عدد المجموعات يتوقف أساسًا على أوقات الذروة. نضبط الاختيار معك مجانًا."),
-    rGrinder: L("Moulin à la demande G9026A : mouture fraîche à chaque tasse, indispensable pour un espresso régulier.",
-                "G9026A on-demand grinder: fresh grounds for every cup, essential for consistent espresso.",
-                "مطحنة G9026A عند الطلب: بنّ مطحون طازج لكل فنجان، ضروري لإسبريسو ثابت الجودة."),
+    rGrinder: L("Moulin à la demande FG-83 : mouture fraîche à chaque tasse, indispensable pour un espresso régulier.",
+                "FG-83 on-demand grinder: fresh grounds for every cup, essential for consistent espresso.",
+                "مطحنة FG-83 عند الطلب: بنّ مطحون طازج لكل فنجان، ضروري لإسبريسو ثابت الجودة."),
     rTwoGrinders: L("Deux moulins conseillés : un pour l’espresso du jour, un second pour le décaféiné ou un deuxième café.",
                     "Two grinders recommended: one for the house espresso, a second for decaf or a second coffee.",
                     "يُنصح بمطحنتين: واحدة لإسبريسو المحل والثانية لقهوة منزوعة الكافيين أو لنوع ثانٍ."),
-    rSet: L("G3200F et moulin G9015C : le départ le plus économique, idéal pour un petit volume.",
-            "G3200F with the G9015C grinder: the most affordable start, ideal for small volumes.",
-            "G3200F مع مطحنة G9015C: أقلّ كلفة للبداية، مثالي للكميات الصغيرة."),
+    rSet: L("FE-110 Mini et moulin FG-64 : le départ le plus économique, idéal pour un petit volume.",
+            "FE-110 Mini with the FG-64 grinder: the most affordable start, ideal for small volumes.",
+            "FE-110 Mini مع مطحنة FG-64: أقلّ كلفة للبداية، مثالي للكميات الصغيرة."),
     r1g: L("Un groupe suffit pour ce volume : moins cher, compact, simple à utiliser.",
            "One group is enough for this volume: cheaper, compact and easy to use.",
            "مجموعة واحدة تكفي لهذا الحجم: أرخص وأصغر وسهلة الاستعمال."),
@@ -140,7 +140,7 @@
     cCost: L("Coût matière par boisson (café, lait, sucre, gobelet) (DT)", "Ingredient cost per drink (coffee, milk, sugar, cup) (DT)", "كلفة المواد لكل مشروب (بن، حليب، سكر، كأس) (د.ت)"),
     cFixed: L("Charges fixes par mois : loyer, salaires, électricité (DT)", "Fixed costs per month: rent, wages, electricity (DT)", "المصاريف الثابتة في الشهر: كراء، أجور، كهرباء (د.ت)"),
     cNet: L("Reste par mois après charges", "Left per month after costs", "المتبقّي في الشهر بعد المصاريف"),
-    cMachine: L("Machine", "Machine", "الآلة"), cGrinder: L("Ajouter le moulin G9026A", "Add the G9026A grinder", "إضافة مطحنة G9026A"),
+    cMachine: L("Machine", "Machine", "الآلة"), cGrinder: L("Ajouter le moulin FG-83", "Add the FG-83 grinder", "إضافة مطحنة FG-83"),
     cEquip: L("Équipement (prix de départ)", "Equipment (starting price)", "المعدّات (السعر الأدنى)"),
     cMargin: L("Marge par boisson", "Margin per drink", "الهامش لكل مشروب"),
     cMonth: L("Marge brute par mois", "Gross margin per month", "الهامش الخام في الشهر"),
@@ -218,7 +218,7 @@
   /* ---------- état ---------- */
   const G = { vol: null, type: null, budget: null };
   const accSel = new Set(); let accCat = "all";
-  const C = { price: 2.5, cups: 150, days: 26, cost: 0.6, fixed: 6000, machine: "g3201", grinder: true };
+  const C = { price: 2.5, cups: 150, days: 26, cost: 0.6, fixed: 6000, machine: "fe210", grinder: true };
   let savState = null;
 
   function chips(name, opts, cur){
@@ -228,19 +228,19 @@
     const { vol, budget, type } = G;
     let items, why = [];
     if (vol === "v_s") {
-      if (budget === "b_1" || ((type === "t_kiosk" || type === "t_office") && budget !== "b_3")) { items = ["g3200f", "g9015c"]; why = ["rSet", "r1g"]; }
-      else if (budget === "b_3") { items = ["g3126c", "g9026a"]; why = ["r1g", "rE61", "rGrinder"]; }
-      else { items = ["g3111a", "g9026a"]; why = ["r1g", "rGrinder"]; }
+      if (budget === "b_1" || ((type === "t_kiosk" || type === "t_office") && budget !== "b_3")) { items = ["fe110", "fg64"]; why = ["rSet", "r1g"]; }
+      else if (budget === "b_3") { items = ["fe130", "fg83"]; why = ["r1g", "rE61", "rGrinder"]; }
+      else { items = ["fe120", "fg83"]; why = ["r1g", "rGrinder"]; }
     } else if (vol === "v_m") {
-      if (budget === "b_1") { items = ["g3120c", "g9026a"]; why = ["r2g", "rGrinder", "rBudget"]; }
-      else if (budget === "b_3") { items = ["g3211a", "g9026a"]; why = ["r2g", "rFlow", "rGrinder"]; }
-      else { items = ["g3201", "g9026a"]; why = ["r2g", "rGrinder"]; }
+      if (budget === "b_1") { items = ["fe205", "fg83"]; why = ["r2g", "rGrinder", "rBudget"]; }
+      else if (budget === "b_3") { items = ["fe220", "fg83"]; why = ["r2g", "rFlow", "rGrinder"]; }
+      else { items = ["fe210", "fg83"]; why = ["r2g", "rGrinder"]; }
     } else if (vol === "v_l") {
-      if (budget === "b_1") { items = ["g3120c", "g9026a"]; why = ["r2g", "rGrinder", "rBudget"]; }
-      else if (budget === "b_3") { items = ["g3211a", "g9026a"]; why = ["r2g", "rFlow", "rGrinder"]; }
-      else { items = ["g3201", "g9026a"]; why = ["r2g", "rGrinder"]; }
+      if (budget === "b_1") { items = ["fe205", "fg83"]; why = ["r2g", "rGrinder", "rBudget"]; }
+      else if (budget === "b_3") { items = ["fe220", "fg83"]; why = ["r2g", "rFlow", "rGrinder"]; }
+      else { items = ["fe210", "fg83"]; why = ["r2g", "rGrinder"]; }
     } else {
-      items = ["g3211a", "g9026a", "g9026a"]; why = ["r2g", "rFlow", "rTwoGrinders"];
+      items = ["fe220", "fg83", "fg83"]; why = ["r2g", "rFlow", "rTwoGrinders"];
       if (budget === "b_1" || budget === "b_2") why.push("rBudget");
     }
     return { items, why };
@@ -277,7 +277,7 @@
   }
 
   // [name, description, items, cash price incl. VAT (about 5% off the separate prices)]
-  const PACKS = [["pk1", "pk1d", ["g3200f", "g9015c"], 4540], ["pk2", "pk2d", ["g3120c", "g9015c"], 7870], ["pk3", "pk3d", ["g3126c", "g9026a"], 9210], ["pk4", "pk4d", ["g3211a", "g9026a"], 12140]];
+  const PACKS = [["pk1", "pk1d", ["fe110", "fg64"], 4540], ["pk2", "pk2d", ["fe205", "fg64"], 7870], ["pk3", "pk3d", ["fe130", "fg83"], 9210], ["pk4", "pk4d", ["fe220", "fg83"], 12140]];
   function packPrice(i){
     const base = sum(PACKS[i][2]), o = packOpt[i] || "cash";
     if (o === "cash") return `<small>${e(S("pFrom"))} <s>${e(money(base))}</s></small><b>${e(money(PACKS[i][3] || Math.round(base * 0.95)))}</b><span>${e(S("dCash"))}</span>`;
@@ -330,7 +330,7 @@
 
   function calcOut(){
     const n = v => Math.max(0, Number(String(v).replace(",", ".")) || 0);
-    const equip = byId[C.machine].price[0] + (C.grinder && byId[C.machine].cat === "machine" ? byId.g9026a.price[0] : 0);
+    const equip = byId[C.machine].price[0] + (C.grinder && byId[C.machine].cat === "machine" ? byId.fg83.price[0] : 0);
     const m = n(C.price) - n(C.cost), monthly = m * n(C.cups) * n(C.days), net = monthly - n(C.fixed);
     const fmt = x => num(Math.round(x * 100) / 100);
     const pay = net <= 0 ? S("cNever") : T(STR.cMonthsU).replace("{n}", num(Math.max(0.1, Math.round(equip / net * 10) / 10)));

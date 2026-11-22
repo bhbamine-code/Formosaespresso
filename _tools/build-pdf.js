@@ -11,7 +11,7 @@ const css = [["Instrument Sans", "instrument-sans-latin", [400, 500, 600]], ["IB
   let n = 0;
   for (const l of Object.keys(DIR)) {
     const out = path.join(ROOT, "fiches", l); fs.mkdirSync(out, { recursive: true });
-    for (const f of fs.readdirSync(path.join(ROOT, DIR[l])).filter(x => /^(g|crm)[0-9a-z]+\.html$/.test(x))) {
+    for (const f of fs.readdirSync(path.join(ROOT, DIR[l])).filter(x => /^(fe|fg|crm)[0-9a-z]+\.html$/.test(x))) {
       const p = await ctx.newPage();
       await p.route(/fonts\.googleapis\.com/, r => r.fulfill({ status: 200, contentType: "text/css", body: css }));
       await p.route(/^https?:\/\/(?!fonts\.googleapis)/, r => r.abort());

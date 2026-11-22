@@ -51,7 +51,7 @@ const purl = (l, id) => `${SITE}/${DIR[l]}/${id}.html`;
       const title = `${pr.name} · ${pr.type} | Formosa Espresso`;
       const desc = `${pr.type} ${pr.name} : ${pr.tagline} ${pr.desc}`.replace(/\s+/g, " ").slice(0, 158);
       const ld = { "@context": "https://schema.org", "@graph": [
-        { "@type": "Product", name: pr.name, sku: pr.id.toUpperCase(), brand: { "@type": "Brand", name: "Gemilai" }, category: pr.type,
+        { "@type": "Product", name: pr.name, sku: pr.id.toUpperCase(), brand: { "@type": "Brand", name: "Formosa Espresso" }, category: pr.type,
           description: pr.desc, image: pr.imgs.map(i => `${SITE}/img/${i}.jpg`), url: purl(l, pr.id),
           offers: { "@type": "AggregateOffer", priceCurrency: "TND", lowPrice: pr.low, highPrice: pr.high, offerCount: 1,
             seller: { "@type": "Organization", name: "Formosa Espresso", url: SITE + "/" } } },
