@@ -64,7 +64,7 @@ const purl = (l, id) => `${SITE}/${DIR[l]}/${id}.html`;
 <html lang="${l}" dir="${l === "ar" ? "rtl" : "ltr"}">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://i.ytimg.com https://amineformosa.goatcounter.com; connect-src https://formsubmit.co https://amineformosa.goatcounter.com; frame-src https://www.youtube-nocookie.com; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://i.ytimg.com https://amineformosa.goatcounter.com; connect-src https://formsubmit.co https://amineformosa.goatcounter.com; frame-src https://www.youtube-nocookie.com; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title>
@@ -149,7 +149,7 @@ th,td{padding:1.2mm 0}tr{page-break-inside:avoid}
     <div class="pr"><small>${esc(D.s.price)}</small><b>${esc(pr.range)}</b><p class="note">${esc(D.s.note)}</p></div>
     <div class="ctas"><a class="btn" href="${home(l)}${l === "fr" ? "?" : "&"}devis=${pr.id}#contact">${esc(D.s.quote)}</a><a class="btn wa" href="https://wa.me/${D.cfg.whatsapp}?text=${encodeURIComponent(pr.wa)}" target="_blank" rel="noopener">${u.wa}</a>${pr.video ? `<a class="btn ghost" href="https://www.youtube.com/watch?v=${pr.video}" target="_blank" rel="noopener">▶ ${u.yt}</a>` : ""}<a class="btn ghost" href="../fiches/${l}/${pr.id}.pdf" download>${u.pdf}</a></div>
     <p class="print-only">${D.cfg.email} · ${D.cfg.phone} · ${u.web} : ${purl(l, pr.id)}</p>
-    ${pr.videos.length ? `<section class="pvids"><h2>${esc(pr.vlabel)}</h2>${pr.videos.map(v => `<figure class="vid"><div class="frame" data-yt="${v.id}"><img src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><button type="button" class="play" aria-label="${esc(pr.vplay)} : ${esc(v.title)}"><span></span></button></div><figcaption><b>${esc(v.title)}</b> ${esc(v.text)}</figcaption></figure>`).join("")}<p class="vnote">${esc(pr.vcredit)}</p></section>` : ""}
+    ${pr.videos.length ? `<section class="pvids"><h2>${esc(pr.vlabel)}</h2>${pr.videos.map(v => `<figure class="vid"><div class="frame" data-yt="${v.id}"><img src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" alt="" loading="lazy" data-vignette><button type="button" class="play" aria-label="${esc(pr.vplay)} : ${esc(v.title)}"><span></span></button></div><figcaption><b>${esc(v.title)}</b> ${esc(v.text)}</figcaption></figure>`).join("")}<p class="vnote">${esc(pr.vcredit)}</p></section>` : ""}
     <h2>${u.specs}</h2>
     <table><tbody>${pr.specs.map(([k, v]) => `<tr><th scope="row">${esc(k)}</th><td>${esc(v)}</td></tr>`).join("")}</tbody></table>
   </div>
@@ -159,9 +159,8 @@ th,td{padding:1.2mm 0}tr{page-break-inside:avoid}
 <div class="grid">${others.map(o => `<a href="${o.id}.html"><img src="../img/${o.imgs[0]}.jpg" alt="" loading="lazy"><span>${esc(o.short)}<small>${esc(D.s.from)} ${esc(o.from)}</small></span></a>`).join("")}</div>
 <a class="all" href="${home(l)}#gamme">${u.all} →</a></div></section>
 <footer><div class="wrap"><span>${esc(D.s.legal1)}</span><span><bdi dir="ltr">${esc(D.cfg.email)}</bdi> · <bdi dir="ltr">${esc(D.cfg.phone)}</bdi></span><span>${esc(D.s.legal2)}</span></div></footer>
-<script>document.querySelectorAll(".frame[data-yt] .play").forEach(b=>b.addEventListener("click",()=>{const f=b.parentNode;f.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+f.dataset.yt+'?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';}));</script>
-<script>document.querySelectorAll(".thumbs button").forEach(b=>b.addEventListener("click",()=>{document.getElementById("main").src=b.dataset.src;document.querySelectorAll(".thumbs button").forEach(x=>x.setAttribute("aria-pressed",x===b));}));</script>
-<script data-goatcounter="https://amineformosa.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script src="/produit.js"></script>
+<script data-goatcounter="https://amineformosa.goatcounter.com/count" async src="/compteur.js"></script>
 </body>
 </html>
 `;

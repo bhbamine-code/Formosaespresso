@@ -16,7 +16,7 @@ const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "
 const rel = (from, to) => { const r = path.posix.relative(path.posix.dirname(from), to); return r || path.posix.basename(to); };
 const homeHref = (from, l, hash) => { const up = rel(from, "index.html").replace(/index\.html$/, ""); return (up || "./") + (l === "fr" ? "" : "?lang=" + l) + (hash || ""); };
 const HASH = { home: "#comparer", guide: "#gamme", range: "#gamme", packs: "#packs", calc: "#rentabilite", sav: "#sav", contact: "#contact", academy: "#apprendre" };
-const CSP = "default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://amineformosa.goatcounter.com; connect-src https://amineformosa.goatcounter.com; base-uri 'self'; object-src 'none'; upgrade-insecure-requests";
+const CSP = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://amineformosa.goatcounter.com; connect-src https://amineformosa.goatcounter.com; base-uri 'self'; object-src 'none'; upgrade-insecure-requests";
 
 (async () => {
   const b = await chromium.launch();
@@ -127,7 +127,7 @@ ${html}
 <section class="more"><h2>${u.read}</h2><ul>${others.map(o => `<li><a href="${esc(rel(cur, o.path[l]))}">${esc(o.title[l])} ${l === "ar" ? "←" : "→"}</a></li>`).join("")}</ul></section>
 </main>
 <footer><div class="wrap"><span>${esc(D.legal1)}</span><span><bdi dir="ltr">${esc(D.cfg.email)}</bdi> · <bdi dir="ltr">${esc(D.cfg.phone)}</bdi></span></div></footer>
-<script data-goatcounter="https://amineformosa.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script data-goatcounter="https://amineformosa.goatcounter.com/count" async src="/compteur.js"></script>
 </body>
 </html>
 `;
