@@ -234,4 +234,76 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://formosaespresso.com/ar/articles/siyanat-alat-espresso.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://formosaespresso.com/articles/entretien-machine-espresso.html"/>
   </url>
+  <url><loc>https://formosaespresso.com/annuaire/</loc><lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formosaespresso.com/annuaire/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://formosaespresso.com/en/directory/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://formosaespresso.com/ar/directory/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formosaespresso.com/annuaire/"/>
+  </url>
+  <url><loc>https://formosaespresso.com/en/directory/</loc><lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formosaespresso.com/annuaire/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://formosaespresso.com/en/directory/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://formosaespresso.com/ar/directory/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formosaespresso.com/annuaire/"/>
+  </url>
+  <url><loc>https://formosaespresso.com/ar/directory/</loc><lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formosaespresso.com/annuaire/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://formosaespresso.com/en/directory/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://formosaespresso.com/ar/directory/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formosaespresso.com/annuaire/"/>
+  </url>
+  <url><loc>https://formosaespresso.com/annuaire/vendeurs-equipement.html</loc><lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formosaespresso.com/annuaire/vendeurs-equipement.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://formosaespresso.com/en/directory/equipment-sellers.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://formosaespresso.com/ar/directory/equipment-sellers.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formosaespresso.com/annuaire/vendeurs-equipement.html"/>
+  </url>
+  <url><loc>https://formosaespresso.com/en/directory/equipment-sellers.html</loc><lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formosaespresso.com/annuaire/vendeurs-equipement.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://formosaespresso.com/en/directory/equipment-sellers.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://formosaespresso.com/ar/directory/equipment-sellers.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formosaespresso.com/annuaire/vendeurs-equipement.html"/>
+  </url>
+  <url><loc>https://formosaespresso.com/ar/directory/equipment-sellers.html</loc><lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formosaespresso.com/annuaire/vendeurs-equipement.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://formosaespresso.com/en/directory/equipment-sellers.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://formosaespresso.com/ar/directory/equipment-sellers.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formosaespresso.com/annuaire/vendeurs-equipement.html"/>
+  </url>
+  <url><loc>https://formosaespresso.com/annuaire/torrefacteurs-cafe.html</loc><lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formosaespresso.com/annuaire/torrefacteurs-cafe.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://formosaespresso.com/en/directory/roasters-coffee-beans.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://formosaespresso.com/ar/directory/roasters-coffee-beans.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formosaespresso.com/annuaire/torrefacteurs-cafe.html"/>
+  </url>
+  <url><loc>https://formosaespresso.com/en/directory/roasters-coffee-beans.html</loc><lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formosaespresso.com/annuaire/torrefacteurs-cafe.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://formosaespresso.com/en/directory/roasters-coffee-beans.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://formosaespresso.com/ar/directory/roasters-coffee-beans.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formosaespresso.com/annuaire/torrefacteurs-cafe.html"/>
+  </url>
+  <url><loc>https://formosaespresso.com/ar/directory/roasters-coffee-beans.html</loc><lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formosaespresso.com/annuaire/torrefacteurs-cafe.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://formosaespresso.com/en/directory/roasters-coffee-beans.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://formosaespresso.com/ar/directory/roasters-coffee-beans.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formosaespresso.com/annuaire/torrefacteurs-cafe.html"/>
+  </url>
+  <url><loc>https://formosaespresso.com/annuaire/techniciens-machine-cafe.html</loc><lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formosaespresso.com/annuaire/techniciens-machine-cafe.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://formosaespresso.com/en/directory/coffee-machine-technicians.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://formosaespresso.com/ar/directory/coffee-machine-technicians.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formosaespresso.com/annuaire/techniciens-machine-cafe.html"/>
+  </url>
+  <url><loc>https://formosaespresso.com/en/directory/coffee-machine-technicians.html</loc><lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formosaespresso.com/annuaire/techniciens-machine-cafe.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://formosaespresso.com/en/directory/coffee-machine-technicians.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://formosaespresso.com/ar/directory/coffee-machine-technicians.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formosaespresso.com/annuaire/techniciens-machine-cafe.html"/>
+  </url>
+  <url><loc>https://formosaespresso.com/ar/directory/coffee-machine-technicians.html</loc><lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formosaespresso.com/annuaire/techniciens-machine-cafe.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://formosaespresso.com/en/directory/coffee-machine-technicians.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://formosaespresso.com/ar/directory/coffee-machine-technicians.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formosaespresso.com/annuaire/techniciens-machine-cafe.html"/>
+  </url>
 </urlset>
