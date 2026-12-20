@@ -21,6 +21,11 @@
     rLede: L("Des cafés torréfiés en Tunisie, choisis pour l’espresso. Commandez-les avec votre machine ou séparément : livraison 7 DT, paiement à la livraison.",
              "Coffee roasted in Tunisia, chosen for espresso. Order it with your machine or on its own: 7 DT delivery, cash on delivery.",
              "قهوة محمّصة في تونس ومختارة للإسبريسو. اطلبها مع آلتك أو وحدها: التوصيل 7 د.ت والدفع عند الاستلام."),
+    dirTag: L("Annuaire", "Directory", "الدليل"),
+    dirRoast: L("Tous les torréfacteurs et vendeurs de café en grains en Tunisie, avec téléphone et adresse.", "All coffee roasters and bean sellers in Tunisia, with phone and address.", "كل محامص القهوة وبائعي البن في تونس، مع الهاتف والعنوان."),
+    dirTech: L("Tous les techniciens et réparateurs de machines à café en Tunisie, avec téléphone et adresse.", "All coffee machine technicians and repairers in Tunisia, with phone and address.", "كل فنيي ومصلحي آلات القهوة في تونس، مع الهاتف والعنوان."),
+    dirEquip: L("Pièces détachées et vendeurs d’équipement", "Spare parts and equipment sellers", "قطع الغيار وبائعو المعدات"),
+    dirGo: L("Voir l’annuaire", "Open the directory", "افتح الدليل"),
     rAll: L("Tous les torréfacteurs", "All roasters", "كل المحمّصين"),
     rSee: L("Voir le torréfacteur", "See the roaster", "عرض المحمّص"),
     rCoffees: L("Ses cafés", "Their coffees", "قهوته"),
@@ -170,11 +175,21 @@
       <span class="cafe-meta">${e(T(origin))} · ${e(S("roast").toLowerCase())} ${e(T(roast))}</span><span class="cafe-notes">${e(T(notes))}</span>
       <span class="pr">${e(money(price))}</span>${badge("cafe:" + id)}${buy("cafe:" + id)}</div>`;
   }
+  const DIRP = { fr: "annuaire/", en: "en/directory/", ar: "ar/directory/" };
+  const DIRF = { roast: { fr: "torrefacteurs-cafe.html", en: "roasters-coffee-beans.html", ar: "roasters-coffee-beans.html" },
+                 tech: { fr: "techniciens-machine-cafe.html", en: "coffee-machine-technicians.html", ar: "coffee-machine-technicians.html" },
+                 equip: { fr: "vendeurs-equipement.html", en: "equipment-sellers.html", ar: "equipment-sellers.html" } };
+  const dirUrl = k => { const l = DIRP[lang] ? lang : "fr"; return DIRP[l] + DIRF[k][l]; };
+  function dirBand(k) {
+    const extra = k === "tech" ? `<a class="dir-sub" href="${dirUrl("equip")}">${e(S("dirEquip"))} →</a>` : "";
+    return `<div class="dir-band"><a class="dir-main" href="${dirUrl(k)}"><span class="dir-tag">${e(S("dirTag"))}</span><span class="dir-tx">${e(S(k === "tech" ? "dirTech" : "dirRoast"))}</span><b>${e(S("dirGo"))} →</b></a>${extra}</div>`;
+  }
   function renderRoasters() {
     const el = $("torrefacteurs"); if (!el) return;
     const list = COFFEES.filter(c => rFilter === "all" || c[1] === rFilter);
     el.innerHTML = `<div class="wrap">
       <div class="head"><div class="stack"><p class="label">${e(S("rLabel"))}</p><h2>${e(S("rH"))}</h2></div><p class="lede">${e(S("rLede"))}</p></div>
+      ${dirBand("roast")}
       <div class="roaster-circles">${ROASTERS.map(r => `<button type="button" class="roaster-circle" data-roaster="${r.id}"><img src="img/partners/logo-${r.id}.svg" alt="" width="120" height="120" loading="lazy"><b>${e(r.name)}</b><small>${e(T(r.city))}</small></button>`).join("")}</div>
       <div class="acc-cats" role="group" aria-label="${e(S("rLabel"))}"><button type="button" data-rfilter="all" aria-pressed="${rFilter === "all"}">${e(S("rAll"))}</button>${ROASTERS.map(r => `<button type="button" data-rfilter="${r.id}" aria-pressed="${rFilter === r.id}">${e(r.name)}</button>`).join("")}</div>
       <div class="acc-items">${list.map(coffeeCard).join("")}</div>
@@ -191,6 +206,7 @@
     const list = TECHS.filter(t => tFilter === "all" || t.region === tFilter);
     el.innerHTML = `<div class="wrap">
       <div class="head"><div class="stack"><p class="label">${e(S("tLabel"))}</p><h2>${e(S("tH"))}</h2></div><p class="lede">${e(S("tLede"))}</p></div>
+      ${dirBand("tech")}
       <div class="acc-cats" role="group" aria-label="${e(S("tLabel"))}"><button type="button" data-tfilter="all" aria-pressed="${tFilter === "all"}">${e(S("tAll"))}</button>${REGIONS.map(([k, n]) => `<button type="button" data-tfilter="${k}" aria-pressed="${tFilter === k}">${e(T(n))}</button>`).join("")}</div>
       <div class="tech-grid">${list.map(techCard).join("")}</div>
       <p class="acc-note">${e(S("demo"))}</p>
