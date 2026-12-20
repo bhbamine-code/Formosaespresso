@@ -21,6 +21,7 @@
     navCalc: L("calculateur", "calculator", "الحاسبة"),
     navSav: L("SAV", "service", "خدمة ما بعد البيع"),
     ftAbout: L("À propos", "About us", "من نحن"),
+    ftDir: L("Annuaire café (vendeurs, torréfacteurs, techniciens)", "Coffee directory (sellers, roasters, technicians)", "دليل القهوة (بائعون، محامص، فنيون)"),
     ftCalc: L("Calculer la rentabilité", "Profitability calculator", "حاسبة المردودية"),
     ftSav: L("Demande d’intervention (SAV)", "Service request", "طلب تدخل (صيانة)"),
     ftArticles: L("Conseils", "Guides", "نصائح"),
